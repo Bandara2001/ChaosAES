@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+results/*.csv
+results/*.png
+results/*.json
+results/*.npy
+.DS_Store
+.idea/
+.vscode/
